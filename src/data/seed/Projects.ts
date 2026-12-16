@@ -152,6 +152,87 @@ export const projectsSeed: Project[] = [
         tags: ['BU', 'KAIT', 'AI'],
     },
     {
+        id: 'proj-verdant-realms',
+        slug: 'verdant-realms',
+        isActive: true,
+        order: 0,
+        category: 'works',
+        status: 'completed',
+        featured: true,
+        year: 2026,
+        title: {
+            en: 'Verdant Realms — On-Chain 3D ARPG on KUB Chain',
+            th: 'Verdant Realms — เกม 3D ARPG บน KUB Chain',
+        },
+        description: {
+            en: '3D open-world Web3 ARPG built for AI Arcade on KUB Chain, featuring ERC-721 relic minting, dual-currency (KUB & Bridged USDT) P2P escrow marketplace, and free-to-farm on-chain gameplay.',
+            th: 'เกม 3D Open-World ARPG บนบล็อกเชน KUB Chain จากงาน AI Arcade on KUB Chain Hackathon มาพร้อมระบบ Mint ไอเทมเป็น NFT (ERC-721), ตลาดซื้อขาย P2P Escrow ด้วย KUB และ Bridged USDT และระบบฟาร์มฟรีแบบเปิด',
+        },
+        shortDescription: {
+            en: 'On-chain 3D ARPG on KUB Mainnet with ERC-721 relics and KUB/USDT P2P marketplace.',
+            th: 'เกม 3D ARPG บน KUB Mainnet พร้อมระบบอาวุธ NFT และตลาด P2P ซื้อขายด้วย KUB/USDT',
+        },
+        descriptionLong: {
+            en: `**Verdant Realms** is a 3D fantasy open-world Action RPG built for the **AI Arcade on KUB Chain** hackathon (hosted by KUB Chain & Superteam Thailand, powered by Tencent Cloud & ElevenLabs) and published on **KUB Store**.
+
+### Blockchain & Smart Contract Architecture (KUB Mainnet — Chain ID 96)
+- **Wallet-as-Identity:** Connects directly to KUB Mainnet wallets (ERC-1271 smart-account compatible via \`wagmi\` / \`viem\`) to bind per-wallet character progression and marketplace ownership without separate passwords.
+- **\`VerdantRelicNFT\` (ERC-721, Solidity 0.8.24 / EVM \`istanbul\`):** On-chain weapon and relic minting (\`forgeMint\`) with rarity, combat stats, and on-chain Forge enhancement (\`enhanceRelic\`), using \`_mint\` so KUB Wallet smart accounts never revert on receive.
+- **\`VerdantMarketplace\` (Dual-Currency Escrow):** P2P NFT escrow supporting both native **KUB** and **Bridged USDT** (via \`SafeERC20\` and \`ReentrancyGuard\` with pull-fallback payouts), plus on-chain **0.05 USDT Boss Summoning Seals**.
+- **Open Free-to-Farm Economy:** No paywall or drop cap. Supports direct P2P sell listings and buy orders with micro-pricing down to \`0.0000001 KUB\` / \`0.000001 USDT\`, alongside 1-tx **KUBLERX** \`KUB → Bridged USDT\` swaps inside the game.
+
+### 3D Engine & ARPG Gameplay
+- **Open World (\`320×320\`, 6 Biomes):** Built with **Next.js (App Router)** and **Three.js**, featuring heightmap elevation, 4-channel RGBA splatmap terrain shaders, \`InstancedMesh\` forests with GLSL wind & canopy occlusion fade, and \`SpatialHashGrid\` collision.
+- **Combat & Progression:** 5 classes (Knight, Barbarian, Mage, Ranger, Rogue), 5-stat combat math (\`STR/AGI/INT/VIT/LUK\`), \`Q/E/R\` active skills, Tetris-grid inventory, \`+1..+15\` Forge enhancement, Abyssal Rifts, 3-phase Elder Wyvern boss, and desktop + tablet touch controls.`,
+            th: `**Verdant Realms** เป็นเกม 3D Fantasy Open-World ARPG บนเว็บที่พัฒนาขึ้นสำหรับงาน **AI Arcade on KUB Chain** Hackathon (จัดโดย KUB Chain ร่วมกับ Superteam Thailand สนับสนุนโดย Tencent Cloud และ ElevenLabs) และเผยแพร่บน **KUB Store**
+
+### สถาปัตยกรรม Blockchain และ Smart Contract (KUB Mainnet — Chain ID 96)
+- **Wallet-as-Identity:** ใช้กระเป๋า KUB Mainnet เป็นตัวตนผู้เล่นโดยตรงผ่าน \`wagmi\` / \`viem\` (รองรับ ERC-1271 Smart Account ของ KUB Wallet) เพื่อผูกเซฟตัวละครและสิทธิ์ความเป็นเจ้าของไอเทมโดยไม่ต้องใช้รหัสผ่าน
+- **\`VerdantRelicNFT\` (ERC-721, Solidity 0.8.24 / EVM \`istanbul\`):** สัญญาอัจฉริยะสำหรับ Mint อาวุธและไอเทมเป็น NFT (\`forgeMint\`) พร้อมเก็บค่าพลังและอัปเกรดตีบวกบนเชน (\`enhanceRelic\`) โดยใช้ \`_mint\` เพื่อรองรับ KUB Wallet Smart Account
+- **\`VerdantMarketplace\` (ตลาด Escrow สองสกุลเงิน):** ระบบซื้อขาย NFT แบบ P2P Escrow รองรับทั้ง **KUB** และ **Bridged USDT** (ใช้ \`SafeERC20\`, \`ReentrancyGuard\` และ pull-fallback) รวมถึงระบบซื้อ **Boss Summoning Seal (0.05 USDT)** บนเชน
+- **เศรษฐกิจแบบฟาร์มฟรี (Free-to-Farm):** ไม่มี Paywall เปิดให้ผู้เล่นตั้งขายและตั้งรับซื้อแบบ P2P ด้วยราคาเริ่มต้นระดับ Micro-pricing (\`0.0000001 KUB\` / \`0.000001 USDT\`) พร้อมระบบ Swap \`KUB → Bridged USDT\` ผ่าน **KUBLERX** ในเกม
+
+### เอนจิน 3D และระบบเกมเพลย์
+- **โลกเปิดขนาด \`320×320\` (6 Biomes):** พัฒนาด้วย **Next.js (App Router)** และ **Three.js** พร้อมระบบ Heightmap, Terrain Splatmap Shader, ป่า \`InstancedMesh\` พร้อม GLSL Wind และ Canopy Occlusion Fade
+- **ระบบต่อสู้และไอเทม:** 5 อาชีพ (Knight, Barbarian, Mage, Ranger, Rogue), สูตรคำนวณ 5 ค่าสถานะ (\`STR/AGI/INT/VIT/LUK\`), สกิล \`Q/E/R\`, กระเป๋าแบบ Tetris-grid, ระบบตีบวก \`+1..+15\`, ดันเจี้ยน Abyssal Rifts, บอส Elder Wyvern 3 เฟส และรองรับทั้งเดสก์ท็อปและแท็บเล็ต`,
+        },
+        image: '/images/verdant-realms-inventory.jpg',
+        images: [
+            {
+                url: '/images/verdant-realms-inventory.jpg',
+                caption: {
+                    en: 'Tetris-Grid Inventory, 3D Equipment Preview, Attributes & P2P Market Access',
+                    th: 'ระบบกระเป๋า Tetris-Grid พรีวิวตัวละคร 3D ค่าสถานะ และทางลัดเข้าตลาด P2P',
+                },
+                isPrimary: true,
+            },
+            {
+                url: '/images/verdant-realms-select-class.jpg',
+                caption: {
+                    en: 'Class Selection & KUB Mainnet Wallet Identity (5 Playable Classes)',
+                    th: 'หน้าเลือก 5 อาชีพ พร้อมเชื่อมต่อกระเป๋า KUB Mainnet',
+                },
+            },
+            {
+                url: '/images/verdant-realms-combat.jpg',
+                caption: {
+                    en: 'Real-Time 3D ARPG Combat, Active Skills (Q/E/R), Quests & On-Chain Ticker',
+                    th: 'ระบบต่อสู้ 3D ARPG แบบเรียลไทม์ พร้อมสกิล Q/E/R เควส และสถานะเชน',
+                },
+            },
+            {
+                url: '/images/verdant-realms-world.jpg',
+                caption: {
+                    en: '320×320 6-Biome Open World in Three.js with Instanced Forests & Minimap',
+                    th: 'แผนที่ Open World 320×320 6 ไบโอม ด้วย Three.js และ Minimap',
+                },
+            },
+        ],
+        link: 'https://www.kubstore.online/game/verdent-realms-e7e12b',
+        github: 'https://github.com/aphsx/kub-arcade-ai',
+        tags: ['Blockchain', 'KUB Chain', 'Solidity', 'Web3', 'ERC-721', 'Three.js', 'Next.js', 'TypeScript', 'Hackathon'],
+    },
+    {
         id: 'proj-dona-agritech',
         slug: 'dona-agritech',
         isActive: true,
