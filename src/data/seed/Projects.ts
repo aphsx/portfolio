@@ -161,8 +161,8 @@ export const projectsSeed: Project[] = [
         featured: true,
         year: 2026,
         title: {
-            en: 'Verdant Realms — On-Chain 3D ARPG on KUB Chain',
-            th: 'Verdant Realms — เกม 3D ARPG บน KUB Chain',
+            en: 'Verdant Realms — Web3 ARPG on KUB',
+            th: 'Verdant Realms — เกม Web3 บน KUB Chain',
         },
         description: {
             en: '3D open-world Web3 ARPG built for AI Arcade on KUB Chain, featuring ERC-721 relic minting, dual-currency (KUB & Bridged USDT) P2P escrow marketplace, and free-to-farm on-chain gameplay.',
