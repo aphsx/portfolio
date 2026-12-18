@@ -1,5 +1,19 @@
 import { TimelineEntry } from '../../types'
 
+const KUB_ARCADE_LUMA_URL = 'https://luma.com/zf933hjz?tk=IzkGCk'
+const KUB_ARCADE_FB_URL =
+    'https://www.facebook.com/kubchain/posts/1499433588984930?ref=embed_post'
+const KUB_ARCADE_GAME_URL =
+    'https://www.kubstore.online/game/verdent-realms-e7e12b'
+const KUB_ARCADE_HERO = '/images/kub-arcade-pitch.jpg'
+const KUB_ARCADE_IMAGES = [
+    '/images/kub-arcade-pitch.jpg',
+    '/images/kub-arcade-speaker.jpg',
+    '/images/kub-arcade-stage.jpg',
+    '/images/verdant-realms-inventory.jpg',
+    '/images/verdant-realms-select-class.jpg',
+]
+
 const INNOVESTX_LINKEDIN_URL =
     'https://www.linkedin.com/posts/innovestx_innovestxopenhouse-futuretalent-lifeatinnovestx-activity-7507665342878388224-E4lJ'
 const INNOVESTX_WEBSITE_URL = 'https://www.innovestx.co.th'
@@ -82,6 +96,69 @@ const BU_ESPORT_IMAGES = [
 // ---------------------------------------------------------------------------
 
 export const timelineSeed: TimelineEntry[] = [
+    {
+        id: 'timeline-kub-ai-arcade-2026',
+        slug: 'ai-arcade-on-kub-chain-2026',
+        title: {
+            en: 'AI Arcade on KUB Chain',
+            th: 'AI Arcade on KUB Chain',
+        },
+        excerpt: {
+            en: 'Built and shipped Verdant Realms — a 3D Web3 ARPG on KUB Mainnet with ERC-721 relic minting and a KUB/USDT P2P marketplace — at the AI Arcade on KUB Chain hackathon.',
+            th: 'เข้าร่วม AI Arcade on KUB Chain Hackathon และพัฒนาเกม Verdant Realms — เกม 3D Web3 ARPG บน KUB Mainnet พร้อมระบบอาวุธ NFT (ERC-721) และตลาดซื้อขาย P2P ด้วย KUB/USDT',
+        },
+        content: {
+            en: `## AI Arcade on KUB Chain
+
+On **15 December 2026**, I joined **AI Arcade on KUB Chain** (hosted by KUB Chain × Superteam Thailand, powered by Tencent Cloud) at **FYI Center, Bangkok** — a one-day hackathon focused on building AI-assisted on-chain games.
+
+## What I Built — Verdant Realms
+
+I built and deployed **Verdant Realms**, a 3D open-world Web3 ARPG playable directly in the browser on **KUB Mainnet (Chain ID 96)** and published on **KUB Store**:
+
+- **Smart Contracts (Solidity 0.8.24):** \`VerdantRelicNFT\` (ERC-721) for on-chain weapon minting & Forge upgrades, and \`VerdantMarketplace\` for dual-currency P2P escrow trading in **KUB** and **Bridged USDT**.
+- **Wallet-as-Identity:** Direct KUB Mainnet wallet sign-in (\`wagmi\` / \`viem\`, ERC-1271 smart-account compatible) with free-to-farm gameplay and micro-priced P2P trading.
+- **3D Engine & Gameplay:** Built with **Next.js** and **Three.js** — 6-biome open world, 5 playable classes, \`Q/E/R\` active skills, Tetris-grid inventory, and boss encounters.
+
+[Play on KUB Store →](${KUB_ARCADE_GAME_URL})`,
+            th: `## AI Arcade on KUB Chain
+
+วันที่ **15 ธันวาคม 2569** ผมได้เข้าร่วมงาน **AI Arcade on KUB Chain** (จัดโดย KUB Chain × Superteam Thailand สนับสนุนโดย Tencent Cloud) ณ **FYI Center กรุงเทพฯ** — งาน Hackathon 1 วันสำหรับการสร้างเกม On-Chain ด้วย AI
+
+## ผลงานที่พัฒนา — Verdant Realms
+
+พัฒนาและปล่อยเกม **Verdant Realms** เกม 3D Open-World Web3 ARPG ที่เล่นบนเว็บและเชื่อมต่อ **KUB Mainnet (Chain ID 96)** โดยเผยแพร่บน **KUB Store**:
+
+- **Smart Contracts (Solidity 0.8.24):** \`VerdantRelicNFT\` (ERC-721) สำหรับ Mint และตีบวกอาวุธบนเชน พร้อม \`VerdantMarketplace\` ตลาด P2P Escrow รองรับทั้ง **KUB** และ **Bridged USDT**
+- **Wallet-as-Identity:** ใช้กระเป๋า KUB Mainnet เป็นตัวตนผู้เล่นโดยตรง (\`wagmi\` / \`viem\`, รองรับ ERC-1271 Smart Account) เล่นฟรี ฟาร์มของและซื้อขาย P2P ได้จริง
+- **เอนจิน 3D และเกมเพลย์:** พัฒนาด้วย **Next.js** และ **Three.js** แผนที่เปิด 6 ไบโอม, 5 อาชีพ, สกิล \`Q/E/R\`, กระเป๋า Tetris-grid และระบบบอส
+
+[เล่นเกมบน KUB Store →](${KUB_ARCADE_GAME_URL})`,
+        },
+        type: 'participation',
+        date: '15 Dec 2026',
+        dateSort: '2026-12-15',
+        image: KUB_ARCADE_HERO,
+        images: KUB_ARCADE_IMAGES,
+        tags: ['KUB Chain', 'Web3', 'Blockchain', 'Hackathon', 'Three.js', 'Solidity'],
+        links: [
+            {
+                label: { en: 'Play on KUB Store', th: 'เล่นบน KUB Store' },
+                url: KUB_ARCADE_GAME_URL,
+            },
+            {
+                label: { en: 'Event Page (Luma)', th: 'หน้างาน (Luma)' },
+                url: KUB_ARCADE_LUMA_URL,
+            },
+            {
+                label: { en: 'KUB Chain Post', th: 'โพสต์ KUB Chain' },
+                url: KUB_ARCADE_FB_URL,
+            },
+        ],
+        isActive: true,
+        order: 0,
+        createdAt: '2026-12-15',
+    },
     {
         id: 'timeline-innovestx-roadshow-2026',
         slug: 'innovestx-university-roadshow-2026',
