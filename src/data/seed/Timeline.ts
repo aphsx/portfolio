@@ -3,7 +3,8 @@ import { TimelineEntry } from '../../types'
 const KUB_ARCADE_LUMA_URL = 'https://luma.com/zf933hjz?tk=IzkGCk'
 const KUB_ARCADE_FB_URL =
     'https://www.facebook.com/kubchain/posts/1499433588984930?ref=embed_post'
-const KUB_ARCADE_GAME_URL =
+const KUB_ARCADE_GAME_URL = 'https://verdant-realms-kub.vercel.app/'
+const KUB_ARCADE_STORE_URL =
     'https://www.kubstore.online/game/verdent-realms-e7e12b'
 const KUB_ARCADE_HERO = '/images/kub-arcade-pitch.jpg'
 const KUB_ARCADE_IMAGES = [
@@ -143,8 +144,12 @@ I built and deployed **Verdant Realms**, a 3D open-world Web3 ARPG playable dire
         tags: ['KUB Chain', 'Web3', 'Blockchain', 'Hackathon', 'Three.js', 'Solidity'],
         links: [
             {
-                label: { en: 'Play on KUB Store', th: 'เล่นบน KUB Store' },
+                label: { en: 'Play Verdant Realms', th: 'เล่น Verdant Realms' },
                 url: KUB_ARCADE_GAME_URL,
+            },
+            {
+                label: { en: 'KUB Store', th: 'หน้าเกมบน KUB Store' },
+                url: KUB_ARCADE_STORE_URL,
             },
             {
                 label: { en: 'Event Page (Luma)', th: 'หน้างาน (Luma)' },
