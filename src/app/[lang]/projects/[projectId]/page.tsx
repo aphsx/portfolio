@@ -172,6 +172,21 @@ const ProjectDetail = () => {
                 {project.link ? t('project.visit') : t('project.coming_soon')}
               </motion.a>
 
+              {project.links?.map((extraLink) => (
+                <motion.a
+                  key={extraLink.url}
+                  href={extraLink.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="inline-flex items-center gap-2 px-5 py-2 rounded-lg text-sm font-medium transition-colors bg-teal-500 hover:bg-teal-600 text-white"
+                >
+                  <HiExternalLink size={16} />
+                  {getLocalized(extraLink.label)}
+                </motion.a>
+              ))}
+
               <motion.a
                 href={project.github || '#'}
                 target={project.github ? '_blank' : '_self'}

@@ -229,6 +229,12 @@ export const projectsSeed: Project[] = [
             },
         ],
         link: 'https://verdant-realms-kub.vercel.app/',
+        links: [
+            {
+                label: { en: 'KUB Store', th: 'เล่นบน KUB Store' },
+                url: 'https://www.kubstore.online/game/verdent-realms-e7e12b',
+            },
+        ],
         github: 'https://github.com/aphsx/kub-arcade-ai',
         tags: ['Blockchain', 'KUB Chain', 'Solidity', 'Web3', 'ERC-721', 'Three.js', 'Next.js', 'TypeScript', 'Hackathon'],
     },

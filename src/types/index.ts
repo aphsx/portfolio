@@ -90,6 +90,10 @@ export interface Project extends BaseEntity {
   images?: ProjectImage[]
   galleryLayout?: 'grid' | 'photos'
   link?: string
+  links?: {
+    label: LocalizedText
+    url: string
+  }[]
   github?: string
   fileUrl?: string
   tags: string[]          // Plain string array — localized tags go in translations
