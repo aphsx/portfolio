@@ -227,6 +227,13 @@ export const projectsSeed: Project[] = [
                     th: 'แผนที่ Open World 320×320 6 ไบโอม ด้วย Three.js และ Minimap',
                 },
             },
+            {
+                url: '/images/verdant-realms-whispering-jungle.jpg',
+                caption: {
+                    en: 'Whispering Jungle Zone — Mythril Meteor Event, Pinned Quests & Night Atmosphere',
+                    th: 'โซน Whispering Jungle พร้อมอีเวนต์ Mythril Meteor เควสที่ปักหมุด และบรรยากาศกลางคืน',
+                },
+            },
         ],
         link: 'https://verdant-realms-kub.vercel.app/',
         links: [
