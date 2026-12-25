@@ -239,7 +239,7 @@ export const projectsSeed: Project[] = [
 - **โลกเปิดขนาด \`320×320\` (6 Biomes):** พัฒนาด้วย **Next.js (App Router)** และ **Three.js** พร้อมระบบ Heightmap, Terrain Splatmap Shader, ป่า \`InstancedMesh\` พร้อม GLSL Wind และ Canopy Occlusion Fade
 - **ระบบต่อสู้และไอเทม:** 5 อาชีพ (Knight, Barbarian, Mage, Ranger, Rogue), สูตรคำนวณ 5 ค่าสถานะ (\`STR/AGI/INT/VIT/LUK\`), สกิล \`Q/E/R\`, กระเป๋าแบบ Tetris-grid, ระบบตีบวก \`+1..+15\`, ดันเจี้ยน Abyssal Rifts, บอส Elder Wyvern 3 เฟส และรองรับทั้งเดสก์ท็อปและแท็บเล็ต`,
         },
-        image: '/images/verdant-realms-inventory.jpg',
+        image: '/certificates/certi-ai-arcade-kub-2026-thumb.png',
         images: [
             {
                 url: '/images/verdant-realms-inventory.jpg',
