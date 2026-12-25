@@ -289,10 +289,75 @@ export const projectsSeed: Project[] = [
         tags: ['Blockchain', 'KUB Chain', 'Solidity', 'Web3', 'ERC-721', 'Three.js', 'Next.js', 'TypeScript', 'Hackathon'],
     },
     {
+        id: 'proj-akkanea',
+        slug: 'akkanea',
+        isActive: true,
+        order: 1,
+        category: 'works',
+        status: 'completed',
+        featured: true,
+        year: 2026,
+        title: {
+            en: 'Akkanea — 3D Browser Action RPG',
+            th: 'Akkanea (ขวานเพลิงทุ่งทอง) — เกม 3D Action RPG บนเบราว์เซอร์',
+        },
+        description: {
+            en: 'Vibe-coded 3D browser Action RPG built with pure JavaScript and Three.js — refactored from a single 10.7 MB Claude Artifact into a modular, GPU-optimized Vite project with custom shaders, IK animation, and 2D Canvas HUD.',
+            th: 'เกม 3D Action RPG บนเบราว์เซอร์ที่พัฒนาแบบ Vibe-code ด้วย JavaScript ล้วนและ Three.js — Refactor จากไฟล์เดียวขนาด 10.7 MB (Claude Artifact) สู่โปรเจกต์ Vite แบบ Modular พร้อมอัปเกรดประสิทธิภาพ GPU, Custom Shaders, IK และ HUD บน Canvas 2D',
+        },
+        shortDescription: {
+            en: 'Vibe-coded 3D ARPG in Three.js, refactored from a 10.7 MB Claude Artifact.',
+            th: 'เกม 3D ARPG บน Three.js ที่ refactor จากไฟล์ Claude Artifact 10.7 MB สู่ระบบ modular',
+        },
+        descriptionLong: {
+            en: `**Akkanea** (*Chapter One: ขวานเพลิงทุ่งทอง*) is a Thai-language 3D Action RPG running directly in the browser with **Three.js** and **vanilla JavaScript** — no heavy game engine, no framework, and no backend server required.
+
+### From Vibe-Coded Claude Artifact to Modular Engine
+- **Origin & Refactoring:** Started as a dense ~1,000-line single-file **Claude Artifact** (10.7 MB with embedded base64 assets). Extracted all assets via custom tooling and refactored into clean ES modules (\`src/game\`, \`src/entities\`, \`src/world\`, \`src/vfx\`, \`src/render\`, \`src/ui\`, \`src/audio\`) with **Vite**, **Vitest**, and **ESLint**.
+- **GPU & Rendering Optimization:** Re-ordered triangles for GPU vertex cache and compressed models with **meshoptimizer** (\`models.bin.gz\`), added \`StaticGroup\` transform caching, **HDR + Bloom** post-processing, dynamic quality scaling (\`25 ms\` downscale / \`11.5 ms\` upscale), and shader pre-warming on load.
+- **Custom Shaders & Procedural Systems:** Instanced golden wheat & grass fields (\`10m\` LOD chunks) with vertex-shader wind and character parting, a top-down **Ground-FX texture** that syncs scorched ground and burned grass, **procedural IK** ram movement and spring hit-reactions, camera-occlusion fade, and a **2D Canvas HUD** with cached static layers plus synthesized WebAudio fallbacks.
+
+### Gameplay & Combat
+- **3-Hit Axe Combo & 5 Skills:** \`1\`–\`4\` elemental lava & crystal skills (stun, 12.5m lava line, 3-point crystal slow, pull-and-explode) plus \`F\` **Mountain Blast** ultimate (+35% damage for 8s), \`Space\` dash, \`Q/E\` potions, and full **keyboard/mouse + mobile touch** controls.
+- **Quest Loop & Boss:** Clear horned rams and man-eating plants across the golden field before facing the **Crimson-Horned Demon Boss** (5,600 HP) with telegraphed red ground-warning zones.`,
+            th: `**Akkanea (อัคคเนย์ — ขวานเพลิงทุ่งทอง)** เป็นเกม 3D Action RPG ภาษาไทยที่เล่นได้ทันทีบนเบราว์เซอร์ พัฒนาด้วย **Three.js** และ **JavaScript ล้วน** โดยไม่ใช้ game engine หรือ server ภายนอก
+
+### จาก Vibe-Code Claude Artifact สู่ระบบ Modular และ Optimization
+- **จุดเริ่มต้นและการ Refactor:** เดิมเป็นไฟล์ **Claude Artifact** ไฟล์เดียวประมาณ 1,000 บรรทัดที่ฝัง asset แบบ base64 ขนาด 10.7 MB จากนั้นเขียนสคริปต์แยก asset และ refactor โครงสร้างเป็นโมดูลชัดเจน (\`src/game\`, \`src/entities\`, \`src/world\`, \`src/vfx\`, \`src/render\`, \`src/ui\`, \`src/audio\`) พร้อมระบบ build/test ด้วย **Vite**, **Vitest** และ **ESLint**
+- **การ Optimize ฝั่ง GPU และการโหลด:** เรียงลำดับสามเหลี่ยมใหม่ให้เข้ากับ GPU cache และบีบอัดโมเดลด้วย **meshoptimizer** (\`models.bin.gz\`), ใช้ \`StaticGroup\` ข้ามการคำนวณวัตถุนิ่ง, ระบบ **HDR + Bloom** พร้อมปรับความละเอียดอัตโนมัติตามเฟรมไทม์ (\`25 ms\` / \`11.5 ms\`) และ \`warmUp()\` คอมไพล์ shader ล่วงหน้า
+- **เทคนิค Shader และระบบเกม:** ทุ่งข้าวและหญ้าแบบ Instancing แบ่งช่องละ \`10 เมตร\` พร้อมลมและแหวกหญ้าใน Vertex Shader, **Ground-FX map** ที่ซิงก์รอยไหม้บนพื้นและหญ้าพร้อมกัน, แกะเดินด้วย **Procedural IK** และสปริงเมื่อโดนตี, ระบบวัตถุบังกล้องจางลงอัตโนมัติ, **HUD บน 2D Canvas** แบบ cache layer และระบบเสียงที่สังเคราะห์สดสำรองได้
+
+### เกมเพลย์และระบบต่อสู้
+- **คอมโบขวาน 3 จังหวะและ 5 สกิล:** สกิล \`1\`–\`4\` (เขี้ยวธรณี, สันเขาเพลิง 12.5 ม., บุปผาอเวจี, วงแหวนภูผา) และท่าไม้ตาย \`F\` **ระเบิดภูผา** (ตีแรงขึ้น 35% นาน 8 วิ), \`Space\` Dash หลบ, ยา \`Q/E\` พร้อมรองรับทั้ง **คีย์บอร์ด/เมาส์ และจอสัมผัส**
+- **เควสและบอส:** ไล่แกะผาหิน ตัดบุปผากินคน และดวลกับ **จอมอสูรเขาชาด** (5,600 HP) ที่ทุกท่าโจมตีมีเขตเตือนสีแดงบนพื้น`,
+        },
+        image: '/images/akkanea-combat.jpg',
+        images: [
+            {
+                url: '/images/akkanea-combat.jpg',
+                caption: {
+                    en: 'Akkanea (ขวานเพลิงทุ่งทอง) — 3D Combat in the Golden Wheat Field with 2D Canvas HUD',
+                    th: 'Akkanea (ขวานเพลิงทุ่งทอง) — ฉากต่อสู้ 3 มิติในทุ่งรวงทองพร้อม HUD บน Canvas 2D',
+                },
+                isPrimary: true,
+            },
+            {
+                url: '/images/akkanea-boss.jpg',
+                caption: {
+                    en: 'Boss Encounter — Crimson-Horned Demon, Camera-Occlusion Fade & Lava VFX',
+                    th: 'ฉากปะทะจอมอสูรเขาชาด พร้อมระบบวัตถุบังกล้องจางลงและเอฟเฟกต์ลาวา',
+                },
+            },
+        ],
+        link: '',
+        github: 'https://github.com/aphsx/akkanea',
+        tags: ['Vibe Coding', 'Three.js', 'JavaScript', 'WebGL 2', 'GLSL', 'meshoptimizer', 'Vite', 'Action RPG'],
+    },
+    {
         id: 'proj-dona-agritech',
         slug: 'dona-agritech',
         isActive: true,
-        order: 1,
+        order: 2,
         category: 'works',
         status: 'completed',
         featured: true,
