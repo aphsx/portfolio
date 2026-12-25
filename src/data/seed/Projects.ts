@@ -299,7 +299,7 @@ export const projectsSeed: Project[] = [
         year: 2026,
         title: {
             en: 'Akkanea — 3D Browser Action RPG',
-            th: 'Akkanea (ขวานเพลิงทุ่งทอง) — เกม 3D Action RPG บนเบราว์เซอร์',
+            th: 'Akkanea — เกม 3D Action RPG บนเบราว์เซอร์',
         },
         description: {
             en: 'Vibe-coded 3D browser Action RPG built with pure JavaScript and Three.js — refactored from a single 10.7 MB Claude Artifact into a modular, GPU-optimized Vite project with custom shaders, IK animation, and 2D Canvas HUD.',
@@ -310,7 +310,7 @@ export const projectsSeed: Project[] = [
             th: 'เกม 3D ARPG บน Three.js ที่ refactor จากไฟล์ Claude Artifact 10.7 MB สู่ระบบ modular',
         },
         descriptionLong: {
-            en: `**Akkanea** (*Chapter One: ขวานเพลิงทุ่งทอง*) is a Thai-language 3D Action RPG running directly in the browser with **Three.js** and **vanilla JavaScript** — no heavy game engine, no framework, and no backend server required.
+            en: `**Akkanea** (*Chapter One*) is a Thai-language 3D Action RPG running directly in the browser with **Three.js** and **vanilla JavaScript** — no heavy game engine, no framework, and no backend server required.
 
 ### From Vibe-Coded Claude Artifact to Modular Engine
 - **Origin & Refactoring:** Started as a dense ~1,000-line single-file **Claude Artifact** (10.7 MB with embedded base64 assets). Extracted all assets via custom tooling and refactored into clean ES modules (\`src/game\`, \`src/entities\`, \`src/world\`, \`src/vfx\`, \`src/render\`, \`src/ui\`, \`src/audio\`) with **Vite**, **Vitest**, and **ESLint**.
@@ -320,7 +320,7 @@ export const projectsSeed: Project[] = [
 ### Gameplay & Combat
 - **3-Hit Axe Combo & 5 Skills:** \`1\`–\`4\` elemental lava & crystal skills (stun, 12.5m lava line, 3-point crystal slow, pull-and-explode) plus \`F\` **Mountain Blast** ultimate (+35% damage for 8s), \`Space\` dash, \`Q/E\` potions, and full **keyboard/mouse + mobile touch** controls.
 - **Quest Loop & Boss:** Clear horned rams and man-eating plants across the golden field before facing the **Crimson-Horned Demon Boss** (5,600 HP) with telegraphed red ground-warning zones.`,
-            th: `**Akkanea (อัคคเนย์ — ขวานเพลิงทุ่งทอง)** เป็นเกม 3D Action RPG ภาษาไทยที่เล่นได้ทันทีบนเบราว์เซอร์ พัฒนาด้วย **Three.js** และ **JavaScript ล้วน** โดยไม่ใช้ game engine หรือ server ภายนอก
+            th: `**Akkanea** เป็นเกม 3D Action RPG ภาษาไทยที่เล่นได้ทันทีบนเบราว์เซอร์ พัฒนาด้วย **Three.js** และ **JavaScript ล้วน** โดยไม่ใช้ game engine หรือ server ภายนอก
 
 ### จาก Vibe-Code Claude Artifact สู่ระบบ Modular และ Optimization
 - **จุดเริ่มต้นและการ Refactor:** เดิมเป็นไฟล์ **Claude Artifact** ไฟล์เดียวประมาณ 1,000 บรรทัดที่ฝัง asset แบบ base64 ขนาด 10.7 MB จากนั้นเขียนสคริปต์แยก asset และ refactor โครงสร้างเป็นโมดูลชัดเจน (\`src/game\`, \`src/entities\`, \`src/world\`, \`src/vfx\`, \`src/render\`, \`src/ui\`, \`src/audio\`) พร้อมระบบ build/test ด้วย **Vite**, **Vitest** และ **ESLint**
@@ -336,8 +336,8 @@ export const projectsSeed: Project[] = [
             {
                 url: '/images/akkanea-combat.jpg',
                 caption: {
-                    en: 'Akkanea (ขวานเพลิงทุ่งทอง) — 3D Combat in the Golden Wheat Field with 2D Canvas HUD',
-                    th: 'Akkanea (ขวานเพลิงทุ่งทอง) — ฉากต่อสู้ 3 มิติในทุ่งรวงทองพร้อม HUD บน Canvas 2D',
+                    en: 'Akkanea — 3D Combat in the Golden Wheat Field with 2D Canvas HUD',
+                    th: 'Akkanea — ฉากต่อสู้ 3 มิติในทุ่งรวงทองพร้อม HUD บน Canvas 2D',
                 },
                 isPrimary: true,
             },
