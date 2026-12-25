@@ -331,21 +331,21 @@ export const projectsSeed: Project[] = [
 - **คอมโบขวาน 3 จังหวะและ 5 สกิล:** สกิล \`1\`–\`4\` (เขี้ยวธรณี, สันเขาเพลิง 12.5 ม., บุปผาอเวจี, วงแหวนภูผา) และท่าไม้ตาย \`F\` **ระเบิดภูผา** (ตีแรงขึ้น 35% นาน 8 วิ), \`Space\` Dash หลบ, ยา \`Q/E\` พร้อมรองรับทั้ง **คีย์บอร์ด/เมาส์ และจอสัมผัส**
 - **เควสและบอส:** ไล่แกะผาหิน ตัดบุปผากินคน และดวลกับ **จอมอสูรเขาชาด** (5,600 HP) ที่ทุกท่าโจมตีมีเขตเตือนสีแดงบนพื้น`,
         },
-        image: '/images/akkanea-combat.jpg',
+        image: '/images/akkanea-boss.jpg',
         images: [
-            {
-                url: '/images/akkanea-combat.jpg',
-                caption: {
-                    en: 'Akkanea — 3D Combat in the Golden Wheat Field with 2D Canvas HUD',
-                    th: 'Akkanea — ฉากต่อสู้ 3 มิติในทุ่งรวงทองพร้อม HUD บน Canvas 2D',
-                },
-                isPrimary: true,
-            },
             {
                 url: '/images/akkanea-boss.jpg',
                 caption: {
                     en: 'Boss Encounter — Crimson-Horned Demon, Camera-Occlusion Fade & Lava VFX',
                     th: 'ฉากปะทะจอมอสูรเขาชาด พร้อมระบบวัตถุบังกล้องจางลงและเอฟเฟกต์ลาวา',
+                },
+                isPrimary: true,
+            },
+            {
+                url: '/images/akkanea-combat.jpg',
+                caption: {
+                    en: 'Akkanea — 3D Combat in the Golden Wheat Field with 2D Canvas HUD',
+                    th: 'Akkanea — ฉากต่อสู้ 3 มิติในทุ่งรวงทองพร้อม HUD บน Canvas 2D',
                 },
             },
         ],
