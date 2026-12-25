@@ -71,31 +71,50 @@ export function CertificateDetail({ project }: CertificateDetailProps) {
         </motion.figure>
       )}
 
-      {project.fileUrl && (
+      {(project.fileUrl || (project.links && project.links.length > 0)) && (
         <motion.div
           {...fadeUp(0.15)}
           className="mb-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm"
         >
-          <a
-            href={project.fileUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-1.5 text-gray-700 underline decoration-gray-300 underline-offset-4 transition-colors hover:text-gray-900 hover:decoration-gray-500 dark:text-gray-300 dark:decoration-gray-600 dark:hover:text-white"
-          >
-            {t('project.viewPdf')}
-            <FiArrowUpRight
-              size={14}
-              className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-            />
-          </a>
-          <a
-            href={project.fileUrl}
-            download
-            className="inline-flex items-center gap-1.5 text-gray-500 transition-colors hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"
-          >
-            <FiDownload size={14} />
-            {t('project.download')}
-          </a>
+          {project.fileUrl && (
+            <>
+              <a
+                href={project.fileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-1.5 text-gray-700 underline decoration-gray-300 underline-offset-4 transition-colors hover:text-gray-900 hover:decoration-gray-500 dark:text-gray-300 dark:decoration-gray-600 dark:hover:text-white"
+              >
+                {t('project.viewPdf')}
+                <FiArrowUpRight
+                  size={14}
+                  className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+              </a>
+              <a
+                href={project.fileUrl}
+                download
+                className="inline-flex items-center gap-1.5 text-gray-500 transition-colors hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"
+              >
+                <FiDownload size={14} />
+                {t('project.download')}
+              </a>
+            </>
+          )}
+          {project.links?.map((item) => (
+            <a
+              key={item.url}
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-1.5 text-gray-700 underline decoration-gray-300 underline-offset-4 transition-colors hover:text-gray-900 hover:decoration-gray-500 dark:text-gray-300 dark:decoration-gray-600 dark:hover:text-white"
+            >
+              {getLocalized(item.label)}
+              <FiArrowUpRight
+                size={14}
+                className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </a>
+          ))}
         </motion.div>
       )}
 

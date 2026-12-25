@@ -141,6 +141,7 @@ I built and deployed **Verdant Realms**, a 3D open-world Web3 ARPG playable dire
         dateSort: '2026-12-15',
         image: KUB_ARCADE_HERO,
         images: KUB_ARCADE_IMAGES,
+        projectId: 'cert-ai-arcade-kub-2026',
         tags: ['KUB Chain', 'Web3', 'Blockchain', 'Hackathon', 'Three.js', 'Solidity'],
         links: [
             {
@@ -158,6 +159,14 @@ I built and deployed **Verdant Realms**, a 3D open-world Web3 ARPG playable dire
             {
                 label: { en: 'KUB Chain Post', th: 'โพสต์ KUB Chain' },
                 url: KUB_ARCADE_FB_URL,
+            },
+            {
+                label: { en: 'Certificate PDF', th: 'ไฟล์ใบประกาศ' },
+                url: '/certificates/certi-ai-arcade-kub-2026.pdf',
+            },
+            {
+                label: { en: 'Verify on VeriKUB', th: 'ตรวจสอบบน VeriKUB' },
+                url: 'https://www.verikub.com/verify/CB-GCME-UZYT-9T7Q',
             },
         ],
         isActive: true,
